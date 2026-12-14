@@ -8,7 +8,8 @@ export const credentialsData: CredentialItem[] = [
     date: "09 Des 2026",
     category: "Full-Stack",
     credentialId: "MS-20261209-bhX5GTaIdaE2yO3S89gj",
-    image: "/images/certificates/myskill-fe-be-specialization.svg",
+    image: "/images/certificates/myskill-fe-be-specialization.png",
+    pdfUrl: "/documents/certificates/myskill-fe-be-specialization.pdf",
     featured: true,
   },
   {
@@ -18,7 +19,8 @@ export const credentialsData: CredentialItem[] = [
     date: "15 Des 2026",
     category: "Full-Stack",
     credentialId: "MS-20261215-h5MTwg5wi3oaybpQAhzg",
-    image: "/images/certificates/myskill-postman.svg",
+    image: "/images/certificates/myskill-postman.png",
+    pdfUrl: "/documents/certificates/myskill-postman.pdf",
   },
   {
     id: "myskill-figma",
@@ -27,7 +29,8 @@ export const credentialsData: CredentialItem[] = [
     date: "15 Des 2026",
     category: "UI/UX",
     credentialId: "MS-20261215-uPwnOjBNnchXLIsZq9cL",
-    image: "/images/certificates/myskill-figma.svg",
+    image: "/images/certificates/myskill-figma.png",
+    pdfUrl: "/documents/certificates/myskill-figma.pdf",
   },
   {
     id: "myskill-chatgpt",
@@ -36,7 +39,8 @@ export const credentialsData: CredentialItem[] = [
     date: "15 Des 2026",
     category: "AI",
     credentialId: "MS-20261215-5N6njAk70ZLrE2YNj7Kx",
-    image: "/images/certificates/myskill-chatgpt.svg",
+    image: "/images/certificates/myskill-chatgpt.png",
+    pdfUrl: "/documents/certificates/myskill-chatgpt.pdf",
   },
   {
     id: "myskill-notetaking-ai",
@@ -45,7 +49,8 @@ export const credentialsData: CredentialItem[] = [
     date: "15 Des 2026",
     category: "AI",
     credentialId: "MS-20261215-ulJIr4C3bbaH4tDLOuy5",
-    image: "/images/certificates/myskill-notetaking-ai.svg",
+    image: "/images/certificates/myskill-notetaking-ai.png",
+    pdfUrl: "/documents/certificates/myskill-notetaking-ai.pdf",
   },
   {
     id: "myskill-ai-intro",
@@ -54,7 +59,8 @@ export const credentialsData: CredentialItem[] = [
     date: "09 Des 2026",
     category: "AI",
     credentialId: "MS-20261209-A0qvcD8tqXRSrQe7BcHu",
-    image: "/images/certificates/myskill-ai-intro.svg",
+    image: "/images/certificates/myskill-ai-intro.png",
+    pdfUrl: "/documents/certificates/myskill-ai-intro.pdf",
   },
   {
     id: "upi-java-oop",
@@ -62,6 +68,7 @@ export const credentialsData: CredentialItem[] = [
     issuer: "Universitas Pendidikan Indonesia × Wajar.id",
     date: "05 Jan 2025",
     category: "Software Eng",
-    image: "/images/certificates/upi-java-oop.svg",
+    image: "/images/certificates/upi-java-oop.png",
+    pdfUrl: "/documents/certificates/upi-java-oop.pdf",
   },
 ];

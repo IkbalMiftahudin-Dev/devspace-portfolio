@@ -49,8 +49,9 @@ export function CertsSection() {
               Pembelajaran teknis yang terverifikasi.
             </h2>
             <p className="mt-4 text-sm sm:text-base text-[var(--muted)] leading-relaxed">
-              Sertifikasi bootcamp, rekayasa perangkat lunak, arsitektur cloud,
-              dan desain antarmuka yang dapat ditinjau secara langsung.
+              Sertifikasi bootcamp dan e-learning, rekayasa perangkat lunak,
+              kecerdasan buatan (AI), serta desain antarmuka yang dapat ditinjau
+              secara langsung.
             </p>
           </div>
 
@@ -71,13 +72,13 @@ export function CertsSection() {
             transition={{ duration: 0.5 }}
             className="mt-10 rounded-[var(--r-card)] bg-[var(--paper)] border border-[var(--line)] overflow-hidden grid grid-cols-1 lg:grid-cols-12"
           >
-            <div className="lg:col-span-6 relative aspect-[16/10] lg:aspect-auto bg-[var(--island)] overflow-hidden group">
+            <div className="lg:col-span-6 relative aspect-[16/10] lg:aspect-auto bg-[#f7f6f2] dark:bg-[#1a1a1f] overflow-hidden group">
               <Image
                 src={featured.image}
                 alt={featured.title}
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
-                className="object-cover group-hover:scale-[1.02] transition-transform duration-500"
+                className="object-contain p-2 group-hover:scale-[1.02] transition-transform duration-500"
               />
             </div>
 
@@ -145,13 +146,13 @@ export function CertsSection() {
               className="group rounded-[var(--r-card)] bg-[var(--paper)] border border-[var(--line)] overflow-hidden flex flex-col justify-between hover:border-[var(--accent)]/60 transition-colors"
             >
               <div>
-                <div className="relative aspect-[16/10] bg-[var(--island)] overflow-hidden">
+                <div className="relative aspect-[16/10] bg-[#f7f6f2] dark:bg-[#1a1a1f] overflow-hidden">
                   <Image
                     src={cert.image}
                     alt={cert.title}
                     fill
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                    className="object-cover group-hover:scale-[1.03] transition-transform duration-500"
+                    className="object-contain p-1.5 group-hover:scale-[1.03] transition-transform duration-500"
                   />
                 </div>
                 <div className="p-5">
