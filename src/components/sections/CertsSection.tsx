@@ -134,7 +134,7 @@ export function CertsSection() {
         )}
 
         {/* Other Credentials Grid */}
-        <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
           {others.map((cert, idx) => (
             <motion.article
               key={cert.id}
@@ -150,7 +150,7 @@ export function CertsSection() {
                     src={cert.image}
                     alt={cert.title}
                     fill
-                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                     className="object-cover group-hover:scale-[1.03] transition-transform duration-500"
                   />
                 </div>
@@ -165,6 +165,11 @@ export function CertsSection() {
                   <p className="mt-1 text-xs text-[var(--muted)]">
                     {cert.issuer}
                   </p>
+                  {cert.credentialId && (
+                    <p className="mt-2 font-mono-label text-[10px] text-[var(--muted)] truncate">
+                      ID: {cert.credentialId}
+                    </p>
+                  )}
                 </div>
               </div>
 
