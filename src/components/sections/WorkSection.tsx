@@ -36,9 +36,9 @@ export function WorkSection() {
               Karya &amp; sistem yang telah dibangun.
             </h2>
             <p className="mt-4 text-sm sm:text-base text-[var(--muted)] leading-relaxed">
-              Kumpulan proyek pilihan mencakup portal instansi, aplikasi
-              full-stack berbasis data, visualisasi web 3D, hingga perancangan
-              UI/UX produk digital.
+              Kumpulan proyek pilihan mencakup portal instansi, aplikasi web
+              full-stack berbasis data, sistem informasi akademik, hingga
+              visualisasi web 3D interaktif.
             </p>
           </div>
 
