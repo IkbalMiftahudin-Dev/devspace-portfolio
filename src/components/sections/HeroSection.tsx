@@ -31,32 +31,32 @@ export function HeroSection() {
       </div>
 
       {/* Center Editorial Typography & Optional Cutout Portrait */}
-      <div className="relative z-10 max-w-[1320px] w-full mx-auto flex-1 flex flex-col items-center justify-center py-8 sm:py-12">
+      <div className="relative z-10 max-w-[1320px] w-full mx-auto flex-1 flex flex-col items-center justify-center py-6 sm:py-10">
         <div className="relative w-full flex flex-col items-center justify-center text-center">
           {/* Background Accent Stroke Layer */}
           <p
             aria-hidden="true"
-            className="pointer-events-none select-none font-display font-extrabold uppercase tracking-[-0.04em] leading-[0.9] text-[clamp(2.8rem,10.5vw,9.2rem)] text-transparent [-webkit-text-stroke:1.5px_var(--studio-stroke)] opacity-55 -mb-[0.65em]"
+            className="pointer-events-none select-none whitespace-nowrap font-display font-extrabold uppercase tracking-[-0.04em] leading-[0.92] text-[clamp(1.9rem,7.1vw,6.6rem)] text-transparent [-webkit-text-stroke:1.5px_var(--studio-stroke)] opacity-55 -mb-[0.68em]"
           >
             {profileData.displayName}
           </p>
 
-          {/* Main Animated Display Heading */}
+          {/* Main Animated Display Heading (Single Line, Zero Orphan Wrap) */}
           <h1
             id="home-title"
-            className="font-display font-extrabold uppercase tracking-[-0.04em] leading-[0.92] text-[clamp(2.8rem,10.5vw,9.2rem)] text-[var(--studio-ink)] flex flex-wrap justify-center"
+            className="relative z-10 whitespace-nowrap font-display font-extrabold uppercase tracking-[-0.04em] leading-[0.94] text-[clamp(1.9rem,7.1vw,6.6rem)] text-[var(--studio-ink)] flex flex-nowrap justify-center"
           >
             {letters.map((char, i) => (
               <motion.span
                 key={`${char}-${i}`}
-                initial={{ opacity: 0, y: 28 }}
+                initial={{ opacity: 0, y: 24 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{
-                  delay: 0.04 * i,
-                  duration: 0.5,
+                  delay: 0.035 * i,
+                  duration: 0.48,
                   ease: [0.22, 1, 0.36, 1],
                 }}
-                className={char === " " ? "w-[0.28em]" : "inline-block"}
+                className={char === " " ? "w-[0.26em]" : "inline-block"}
               >
                 {char === " " ? "\u00A0" : char}
               </motion.span>
@@ -69,7 +69,7 @@ export function HeroSection() {
               initial={{ opacity: 0, y: 18, scale: 0.97 }}
               animate={{ opacity: 1, y: 0, scale: 1 }}
               transition={{ delay: 0.25, duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
-              className="relative w-[220px] sm:w-[290px] md:w-[330px] aspect-[3/4] -mt-6 sm:-mt-10 md:-mt-14 pointer-events-none select-none"
+              className="relative z-20 w-[230px] sm:w-[300px] md:w-[340px] aspect-[3/4] -mt-4 sm:-mt-8 md:-mt-10 pointer-events-none select-none"
               style={{
                 maskImage:
                   "linear-gradient(to bottom, black 82%, transparent 100%)",
@@ -82,7 +82,7 @@ export function HeroSection() {
                 alt={`Potret ${profileData.fullName}`}
                 fill
                 priority
-                sizes="(max-width: 640px) 220px, (max-width: 768px) 290px, 330px"
+                sizes="(max-width: 640px) 230px, (max-width: 768px) 300px, 340px"
                 className="object-contain object-bottom drop-shadow-[0_20px_32px_rgba(0,0,0,0.28)]"
               />
             </motion.div>

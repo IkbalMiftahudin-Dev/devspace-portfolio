@@ -18,9 +18,9 @@ export const profileData: ProfileData = {
   contactHeadline: "Punya sistem atau produk web yang ingin dibangun?",
   contactSubheadline:
     "Mari diskusikan kebutuhan proyek, peluang karier, atau kolaborasi teknis — respon cepat pada jam kerja.",
-  email: "ikbalmiftahudin151105@gmail.com",
-  whatsappNumber: "6281234567890", // TODO: Ganti nomor WhatsApp asli (format 62...)
-  whatsappDisplay: "+62 812-3456-7890",
+  email: "ikbalmiftahudin15@upi.edu",
+  whatsappNumber: "6283844619720",
+  whatsappDisplay: "+62 838-4461-9720",
   githubUrl: "https://github.com/IkbalMiftahudin-Dev",
   githubDisplay: "github.com/IkbalMiftahudin-Dev",
   linkedinUrl: "https://www.linkedin.com/in/ikbal-miftahudin", // TODO: Ganti URL LinkedIn asli
