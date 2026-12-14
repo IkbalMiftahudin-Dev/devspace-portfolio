@@ -66,18 +66,24 @@ export function HeroSection() {
           {/* Optional Cutout Photo Slot */}
           {profileData.profileImage && (
             <motion.div
-              initial={{ opacity: 0, scale: 0.96 }}
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{ delay: 0.3, duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
-              className="relative w-[240px] sm:w-[320px] aspect-[4/5] -mt-6 sm:-mt-10 pointer-events-none"
+              initial={{ opacity: 0, y: 18, scale: 0.97 }}
+              animate={{ opacity: 1, y: 0, scale: 1 }}
+              transition={{ delay: 0.25, duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
+              className="relative w-[220px] sm:w-[290px] md:w-[330px] aspect-[3/4] -mt-6 sm:-mt-10 md:-mt-14 pointer-events-none select-none"
+              style={{
+                maskImage:
+                  "linear-gradient(to bottom, black 82%, transparent 100%)",
+                WebkitMaskImage:
+                  "linear-gradient(to bottom, black 82%, transparent 100%)",
+              }}
             >
               <Image
                 src={profileData.profileImage}
                 alt={`Potret ${profileData.fullName}`}
                 fill
                 priority
-                sizes="(max-width: 640px) 240px, 320px"
-                className="object-contain object-bottom drop-shadow-2xl"
+                sizes="(max-width: 640px) 220px, (max-width: 768px) 290px, 330px"
+                className="object-contain object-bottom drop-shadow-[0_20px_32px_rgba(0,0,0,0.28)]"
               />
             </motion.div>
           )}

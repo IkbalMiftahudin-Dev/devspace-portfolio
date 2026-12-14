@@ -58,6 +58,7 @@ export interface ProjectItem {
   category: Exclude<ProjectCategory, "Semua">;
   description: string;
   stack: string[];
+  image?: string;
   repoUrl?: string;
   demoUrl?: string;
   privateLabel?: string;

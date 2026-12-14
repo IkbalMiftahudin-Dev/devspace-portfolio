@@ -26,7 +26,7 @@ export const profileData: ProfileData = {
   linkedinUrl: "https://www.linkedin.com/in/ikbal-miftahudin", // TODO: Ganti URL LinkedIn asli
   linkedinDisplay: "linkedin.com/in/ikbal-miftahudin",
   cvUrl: "/documents/CV_Ikbal_Miftahudin.pdf", // TODO: Simpan file PDF CV di public/documents/
-  // profileImage: "/images/profile-cutout.png", // TODO: Aktifkan setelah menaruh foto PNG cutout di public/images/
+  profileImage: "/images/profile-cutout.png",
   siteUrl: "https://portofolio-ikbal.vercel.app", // TODO: Sesuaikan domain Vercel setelah deploy
 };
 

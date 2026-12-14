@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import { AnimatePresence, motion } from "motion/react";
 import { ArrowUpRight, Github, Lock } from "lucide-react";
 import { projectCategories, projectsData } from "@/data/projects";
@@ -32,11 +33,12 @@ export function WorkSection() {
               id="work-title"
               className="mt-3 font-display text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight leading-[1.08]"
             >
-              Kode yang dirilis, langsung dari GitHub.
+              Karya &amp; sistem yang telah dibangun.
             </h2>
             <p className="mt-4 text-sm sm:text-base text-[var(--muted)] leading-relaxed">
-              Kumpulan proyek aktif mencakup aplikasi full-stack, antarmuka
-              interaktif, hingga sistem backend terstruktur.
+              Kumpulan proyek pilihan mencakup portal instansi, aplikasi
+              full-stack berbasis data, visualisasi web 3D, hingga perancangan
+              UI/UX produk digital.
             </p>
           </div>
 
@@ -44,7 +46,7 @@ export function WorkSection() {
             <span className="text-2xl font-display font-bold text-[var(--ink)]">
               {filteredProjects.length}
             </span>
-            <span>repositori</span>
+            <span>proyek</span>
           </div>
         </div>
 
@@ -103,32 +105,46 @@ export function WorkSection() {
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, scale: 0.96 }}
                 transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
-                className="group rounded-[var(--r-card)] bg-[var(--paper)] border border-[var(--line)] p-6 flex flex-col justify-between hover:border-[var(--accent)]/60 transition-colors"
+                className="group rounded-[var(--r-card)] bg-[var(--paper)] border border-[var(--line)] overflow-hidden flex flex-col justify-between hover:border-[var(--accent)]/60 transition-colors"
               >
                 <div>
-                  <div className="flex items-center justify-between gap-2 font-mono-label text-[11px] uppercase tracking-[0.1em] text-[var(--muted)]">
-                    <span className="text-[var(--accent)] font-semibold">
-                      {project.index}
-                    </span>
-                    <span>
-                      {project.language} · {project.date}
-                    </span>
+                  {project.image && (
+                    <div className="relative aspect-[16/10] w-full bg-[var(--canvas-2)] border-b border-[var(--line)] overflow-hidden">
+                      <Image
+                        src={project.image}
+                        alt={`Tampilan ${project.title}`}
+                        fill
+                        sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                        className="object-cover object-top group-hover:scale-[1.03] transition-transform duration-500"
+                      />
+                    </div>
+                  )}
+
+                  <div className="p-6 pb-0">
+                    <div className="flex items-center justify-between gap-2 font-mono-label text-[11px] uppercase tracking-[0.1em] text-[var(--muted)]">
+                      <span className="text-[var(--accent)] font-semibold">
+                        {project.index}
+                      </span>
+                      <span>
+                        {project.language} · {project.date}
+                      </span>
+                    </div>
+
+                    <h3 className="mt-3 font-display text-xl font-bold tracking-tight text-[var(--ink)] group-hover:text-[var(--accent)] transition-colors">
+                      {project.title}
+                    </h3>
+
+                    <p className="mt-1 font-mono-label text-[11px] text-[var(--muted)] truncate">
+                      {project.repoPath}
+                    </p>
+
+                    <p className="mt-3 text-sm text-[var(--ink-2)] leading-relaxed">
+                      {project.description}
+                    </p>
                   </div>
-
-                  <h3 className="mt-4 font-display text-xl font-bold tracking-tight text-[var(--ink)] group-hover:text-[var(--accent)] transition-colors">
-                    {project.title}
-                  </h3>
-
-                  <p className="mt-1 font-mono-label text-[11px] text-[var(--muted)] truncate">
-                    {project.repoPath}
-                  </p>
-
-                  <p className="mt-3 text-sm text-[var(--ink-2)] leading-relaxed">
-                    {project.description}
-                  </p>
                 </div>
 
-                <div className="mt-6 pt-5 border-t border-[var(--line)]">
+                <div className="p-6 mt-5 pt-5 border-t border-[var(--line)]">
                   <div className="flex flex-wrap gap-1.5">
                     {project.stack.map((tech) => (
                       <span
