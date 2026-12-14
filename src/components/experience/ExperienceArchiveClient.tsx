@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { AnimatePresence, motion } from "motion/react";
 import { ArrowLeft, Calendar, ChevronDown, MapPin } from "lucide-react";
 import { organizationArchives, primaryExperience } from "@/data/experience";
@@ -53,14 +54,27 @@ export function ExperienceArchiveClient() {
                 key={exp.role}
                 className="rounded-[var(--r-card)] bg-[var(--paper)] border border-[var(--line)] p-6 sm:p-8"
               >
-                <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-3">
-                  <div>
-                    <h3 className="font-display text-2xl font-bold text-[var(--ink)]">
-                      {exp.role}
-                    </h3>
-                    <p className="text-base font-medium text-[var(--accent)] mt-1">
-                      {exp.organization}
-                    </p>
+                <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
+                  <div className="flex items-start gap-4">
+                    {exp.logo && (
+                      <div className="relative h-12 w-28 flex-shrink-0 rounded-[var(--r-pill)] bg-white border border-[var(--line)] overflow-hidden">
+                        <Image
+                          src={exp.logo}
+                          alt={`Logo ${exp.organization}`}
+                          fill
+                          sizes="112px"
+                          className="object-contain p-1.5"
+                        />
+                      </div>
+                    )}
+                    <div>
+                      <h3 className="font-display text-2xl font-bold text-[var(--ink)]">
+                        {exp.role}
+                      </h3>
+                      <p className="text-base font-medium text-[var(--accent)] mt-1">
+                        {exp.organization}
+                      </p>
+                    </div>
                   </div>
                   <div className="flex flex-wrap sm:flex-col sm:items-end gap-2 font-mono-label text-xs text-[var(--muted)]">
                     <span className="inline-flex items-center gap-1.5">

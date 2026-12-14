@@ -72,6 +72,7 @@ export interface ExperienceDetail {
 export interface ExperienceItem {
   role: string;
   organization: string;
+  logo?: string;
   period: string;
   location: string;
   summary: string;
@@ -80,6 +81,7 @@ export interface ExperienceItem {
 
 export interface EducationItem {
   institution: string;
+  logo?: string;
   degree: string;
   period: string;
   gpa?: string;

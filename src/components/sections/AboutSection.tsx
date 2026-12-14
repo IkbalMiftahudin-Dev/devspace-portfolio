@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { AnimatePresence, motion } from "motion/react";
 import { ArrowUpRight, ChevronDown, GraduationCap, Briefcase } from "lucide-react";
 import {
@@ -59,14 +60,27 @@ export function AboutSection() {
                   key={exp.role}
                   className="rounded-[var(--r-card)] bg-[var(--paper)] border border-[var(--line)] p-6"
                 >
-                  <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-2">
-                    <div>
-                      <h3 className="font-display text-xl font-bold text-[var(--ink)]">
-                        {exp.role}
-                      </h3>
-                      <p className="text-sm font-medium text-[var(--accent)] mt-0.5">
-                        {exp.organization}
-                      </p>
+                  <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-3">
+                    <div className="flex items-start gap-4">
+                      {exp.logo && (
+                        <div className="relative h-12 w-24 flex-shrink-0 rounded-[var(--r-pill)] bg-white border border-[var(--line)] p-2 flex items-center justify-center">
+                          <Image
+                            src={exp.logo}
+                            alt={`Logo ${exp.organization}`}
+                            fill
+                            sizes="96px"
+                            className="object-contain p-1.5"
+                          />
+                        </div>
+                      )}
+                      <div>
+                        <h3 className="font-display text-xl font-bold text-[var(--ink)]">
+                          {exp.role}
+                        </h3>
+                        <p className="text-sm font-medium text-[var(--accent)] mt-0.5">
+                          {exp.organization}
+                        </p>
+                      </div>
                     </div>
                     <span className="font-mono-label text-xs text-[var(--muted)] whitespace-nowrap">
                       {exp.period}
@@ -147,22 +161,35 @@ export function AboutSection() {
                 {educationList.map((edu) => (
                   <div
                     key={edu.institution}
-                    className="rounded-[var(--r-card)] bg-[var(--paper)] border border-[var(--line)] p-6"
+                    className="rounded-[var(--r-card)] bg-[var(--paper)] border border-[var(--line)] p-6 flex items-start gap-4"
                   >
-                    <span className="font-mono-label text-xs text-[var(--muted)]">
-                      {edu.period}
-                    </span>
-                    <h3 className="mt-2 font-display text-xl font-bold text-[var(--ink)]">
-                      {edu.institution}
-                    </h3>
-                    <p className="mt-1 text-sm text-[var(--ink-2)]">
-                      {edu.degree}
-                    </p>
-                    {edu.gpa && (
-                      <p className="mt-3 inline-block px-2.5 py-1 rounded-[var(--r-pill)] bg-[var(--accent-soft)] font-mono-label text-xs font-medium text-[var(--accent)]">
-                        {edu.gpa}
-                      </p>
+                    {edu.logo && (
+                      <div className="relative w-14 h-14 flex-shrink-0 rounded-[var(--r-pill)] bg-white border border-[var(--line)] overflow-hidden">
+                        <Image
+                          src={edu.logo}
+                          alt={`Logo ${edu.institution}`}
+                          fill
+                          sizes="56px"
+                          className="object-contain p-1.5"
+                        />
+                      </div>
                     )}
+                    <div className="min-w-0">
+                      <span className="font-mono-label text-xs text-[var(--muted)]">
+                        {edu.period}
+                      </span>
+                      <h3 className="mt-1 font-display text-xl font-bold text-[var(--ink)]">
+                        {edu.institution}
+                      </h3>
+                      <p className="mt-1 text-sm text-[var(--ink-2)]">
+                        {edu.degree}
+                      </p>
+                      {edu.gpa && (
+                        <p className="mt-3 inline-block px-2.5 py-1 rounded-[var(--r-pill)] bg-[var(--accent-soft)] font-mono-label text-xs font-medium text-[var(--accent)]">
+                          {edu.gpa}
+                        </p>
+                      )}
+                    </div>
                   </div>
                 ))}
               </div>

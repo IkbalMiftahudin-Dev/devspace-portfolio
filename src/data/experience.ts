@@ -8,12 +8,13 @@ import type {
 // TODO: Ganti pengalaman, pendidikan, dan daftar organisasi dengan riwayat asli kamu.
 export const primaryExperience: ExperienceItem[] = [
   {
-    role: "Full-Stack Web Developer (Magang / Freelance)",
-    organization: "Studio Digital & Proyek Independen",
-    period: "Jan 2026 — Sekarang",
+    role: "Full-Stack Web Developer (Magang)",
+    organization: "PT Dwi Purwa Teknologi",
+    logo: "/images/logos/dwi-purwa-teknologi.png",
+    period: "Magang Industri",
     location: "Bandung, ID",
     summary:
-      "Membangun aplikasi web full-stack, sistem manajemen konten, dan antarmuka responsif untuk klien bisnis serta proyek produk digital.",
+      "Terlibat dalam pengembangan aplikasi web full-stack, integrasi antarmuka dan API, serta pengelolaan basis data untuk solusi teknologi dan instansi di PT Dwi Purwa Teknologi.",
     details: [
       {
         topic: "Pengembangan Frontend & Design System (Next.js & TypeScript)",
@@ -43,12 +44,14 @@ export const primaryExperience: ExperienceItem[] = [
 export const educationList: EducationItem[] = [
   {
     institution: "Universitas Pendidikan Indonesia",
+    logo: "/images/logos/upi.svg",
     degree: "S1 Rekayasa Perangkat Lunak",
     period: "2024 — Sekarang",
     gpa: "IPK: 3.75 / 4.00",
   },
   {
-    institution: "SMK Assalam Bandung",
+    institution: "SMK Assalaam Bandung",
+    logo: "/images/logos/smk-assalaam.png",
     degree: "Rekayasa Perangkat Lunak",
     period: "2021 — 2024",
     gpa: "IPK: 92.3",
