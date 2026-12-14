@@ -5,7 +5,7 @@ import Link from "next/link";
 import { AnimatePresence, motion } from "motion/react";
 import { ArrowUpRight, ChevronDown, GraduationCap, Briefcase } from "lucide-react";
 import {
-  educationData,
+  educationList,
   primaryExperience,
   techStackGroups,
 } from "@/data/experience";
@@ -143,21 +143,28 @@ export function AboutSection() {
                 <span>Pendidikan</span>
               </div>
 
-              <div className="rounded-[var(--r-card)] bg-[var(--paper)] border border-[var(--line)] p-6">
-                <span className="font-mono-label text-xs text-[var(--muted)]">
-                  {educationData.period}
-                </span>
-                <h3 className="mt-2 font-display text-xl font-bold text-[var(--ink)]">
-                  {educationData.institution}
-                </h3>
-                <p className="mt-1 text-sm text-[var(--ink-2)]">
-                  {educationData.degree}
-                </p>
-                {educationData.gpa && (
-                  <p className="mt-3 inline-block px-2.5 py-1 rounded-[var(--r-pill)] bg-[var(--accent-soft)] font-mono-label text-xs font-medium text-[var(--accent)]">
-                    {educationData.gpa}
-                  </p>
-                )}
+              <div className="space-y-4">
+                {educationList.map((edu) => (
+                  <div
+                    key={edu.institution}
+                    className="rounded-[var(--r-card)] bg-[var(--paper)] border border-[var(--line)] p-6"
+                  >
+                    <span className="font-mono-label text-xs text-[var(--muted)]">
+                      {edu.period}
+                    </span>
+                    <h3 className="mt-2 font-display text-xl font-bold text-[var(--ink)]">
+                      {edu.institution}
+                    </h3>
+                    <p className="mt-1 text-sm text-[var(--ink-2)]">
+                      {edu.degree}
+                    </p>
+                    {edu.gpa && (
+                      <p className="mt-3 inline-block px-2.5 py-1 rounded-[var(--r-pill)] bg-[var(--accent-soft)] font-mono-label text-xs font-medium text-[var(--accent)]">
+                        {edu.gpa}
+                      </p>
+                    )}
+                  </div>
+                ))}
               </div>
             </div>
 

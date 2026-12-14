@@ -40,12 +40,20 @@ export const primaryExperience: ExperienceItem[] = [
   },
 ];
 
-export const educationData: EducationItem = {
-  institution: "Universitas / Institusi Pendidikan Anda",
-  degree: "S1 Teknik Informatika / Rekayasa Perangkat Lunak",
-  period: "2023 — Sekarang",
-  gpa: "IPK: 3.85 / 4.00",
-};
+export const educationList: EducationItem[] = [
+  {
+    institution: "Universitas Pendidikan Indonesia",
+    degree: "S1 Rekayasa Perangkat Lunak",
+    period: "2024 — Sekarang",
+    gpa: "IPK: 3.75 / 4.00",
+  },
+  {
+    institution: "SMK Assalam Bandung",
+    degree: "Rekayasa Perangkat Lunak",
+    period: "2021 — 2024",
+    gpa: "IPK: 92.3",
+  },
+];
 
 export const techStackGroups: TechStackGroup[] = [
   {
