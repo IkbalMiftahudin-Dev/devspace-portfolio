@@ -1,0 +1,176 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  /* Palet Aksen Elegan: Burnished Bronze & Warm Champagne */
+  --brand-core: #9a5b2c;
+  --brand-vivid: #b56c35;
+  --brand-bright: #d49a6a;
+  --brand-soft: #f3e4d7;
+
+  /* Permukaan Light Mode (Editorial Warm Alabaster) */
+  --canvas: #f5f3ee;
+  --canvas-2: #eae6dd;
+  --paper: #fcfbf8;
+  --surface-sand: #e6e1d7;
+
+  /* Tinta & Garis Light Mode */
+  --ink: #141311;
+  --ink-2: #3b3834;
+  --muted: #66615a;
+  --line: rgba(20, 19, 17, 0.12);
+  --line-strong: rgba(20, 19, 17, 0.24);
+  --nav-bg: rgba(245, 243, 238, 0.88);
+
+  /* Aksen Aktif */
+  --accent: var(--brand-core);
+  --accent-ink: #ffffff;
+  --accent-soft: rgba(154, 91, 44, 0.11);
+
+  /* Dark Island (Kontras Editorial) */
+  --island: #121214;
+  --island-2: #1b1b1f;
+  --island-ink: #f5f3ee;
+  --island-muted: #a19c93;
+  --island-line: rgba(245, 243, 238, 0.14);
+  --island-accent: var(--brand-bright);
+
+  /* Layout & Radius */
+  --r-island: 8px;
+  --r-card: 6px;
+  --r-pill: 4px;
+  --maxw: 1320px;
+  --gutter: clamp(18px, 4vw, 48px);
+  --island-inset: clamp(8px, 1.2vw, 16px);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Hero Studio Background */
+  --studio-bg: radial-gradient(60% 66% at 55% 38%, #efece5, #e5e0d6 55%, #d9d3c6);
+  --studio-ink: #141311;
+  --studio-muted: #5c5750;
+  --studio-stroke: rgba(154, 91, 44, 0.45);
+}
+
+.dark {
+  --canvas: #0c0c0e;
+  --canvas-2: #141418;
+  --paper: #16161a;
+  --surface-sand: #131317;
+
+  --ink: #f4f2ed;
+  --ink-2: #ccc7be;
+  --muted: #969086;
+  --line: rgba(244, 242, 237, 0.12);
+  --line-strong: rgba(244, 242, 237, 0.24);
+  --nav-bg: rgba(12, 12, 14, 0.86);
+
+  --accent: var(--brand-bright);
+  --accent-ink: #14100c;
+  --accent-soft: rgba(212, 154, 106, 0.14);
+
+  --island: #131316;
+  --island-2: #1c1c21;
+  --island-ink: #f4f2ed;
+  --island-muted: #9e988e;
+  --island-line: rgba(244, 242, 237, 0.13);
+  --island-accent: var(--brand-bright);
+
+  --studio-bg: radial-gradient(60% 66% at 55% 38%, #1a191d, #111114 56%, #09090b);
+  --studio-ink: #f4f2ed;
+  --studio-muted: #9e988e;
+  --studio-stroke: rgba(212, 154, 106, 0.52);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--canvas);
+    color: var(--ink);
+  }
+
+  body {
+    font-family: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+    background-color: var(--canvas);
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: var(--accent-soft);
+    color: var(--ink);
+  }
+}
+
+.font-display {
+  font-family: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+}
+
+.font-mono-label {
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Dark Island Editorial Block */
+.ed-island {
+  background-color: var(--island);
+  color: var(--island-ink);
+  border-radius: var(--r-island);
+  margin-inline: var(--island-inset);
+}
+
+.ed-sand {
+  background-color: var(--surface-sand);
+  color: var(--ink);
+}
+
+/* Hero Studio Section + Film Grain Overlay */
+.hero-studio {
+  min-height: 100svh;
+  padding: calc(76px + clamp(8px, 1.8svh, 20px)) var(--gutter) clamp(24px, 4svh, 48px);
+  background: var(--studio-bg);
+  color: var(--studio-ink);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-studio::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+  opacity: 0.045;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23g)'/%3E%3C/svg%3E");
+  background-size: 120px 120px;
+}
+
+/* Ticker Marquee */
+@keyframes ticker-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-ticker {
+  display: flex;
+  width: max-content;
+  animation: ticker-scroll 28s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-ticker {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}

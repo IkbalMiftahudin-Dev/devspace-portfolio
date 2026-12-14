@@ -1,0 +1,109 @@
+import type {
+  EducationItem,
+  ExperienceItem,
+  OrganizationArchive,
+  TechStackGroup,
+} from "@/types/portfolio";
+
+// TODO: Ganti pengalaman, pendidikan, dan daftar organisasi dengan riwayat asli kamu.
+export const primaryExperience: ExperienceItem[] = [
+  {
+    role: "Full-Stack Web Developer (Magang / Freelance)",
+    organization: "Studio Digital & Proyek Independen",
+    period: "Jan 2026 — Sekarang",
+    location: "Bandung, ID",
+    summary:
+      "Membangun aplikasi web full-stack, sistem manajemen konten, dan antarmuka responsif untuk klien bisnis serta proyek produk digital.",
+    details: [
+      {
+        topic: "Pengembangan Frontend & Design System (Next.js & TypeScript)",
+        bullets: [
+          "Membangun antarmuka berbasis komponen modular menggunakan Next.js App Router, Tailwind CSS, dan Motion.",
+          "Meningkatkan skor Core Web Vitals (LCP & CLS) melalui optimasi gambar, font preload, dan code-splitting.",
+        ],
+      },
+      {
+        topic: "Perancangan Backend & Basis Data (Laravel / Node.js & SQL)",
+        bullets: [
+          "Merancang skema relasional ternormalisasi beserta REST API tervalidasi untuk kebutuhan operasional bisnis.",
+          "Menerapkan autentikasi berbasis sesi/token serta dokumentasi endpoint yang rapi untuk kolaborasi tim.",
+        ],
+      },
+      {
+        topic: "Deployment & Pemeliharaan Produksi",
+        bullets: [
+          "Mengelola pipeline CI/CD otomatis menggunakan GitHub dan Vercel dengan preview deployment per pull request.",
+          "Melakukan audit SEO teknis (metadata dinamis, sitemap, OpenGraph) dan pemantauan error pasca-rilis.",
+        ],
+      },
+    ],
+  },
+];
+
+export const educationData: EducationItem = {
+  institution: "Universitas / Institusi Pendidikan Anda",
+  degree: "S1 Teknik Informatika / Rekayasa Perangkat Lunak",
+  period: "2023 — Sekarang",
+  gpa: "IPK: 3.85 / 4.00",
+};
+
+export const techStackGroups: TechStackGroup[] = [
+  {
+    category: "Bahasa Pemrograman",
+    items: ["TypeScript", "JavaScript", "PHP", "Python", "SQL", "HTML5", "CSS3"],
+  },
+  {
+    category: "Web & Framework",
+    items: ["Next.js", "React", "Laravel", "Tailwind CSS", "Motion", "Node.js"],
+  },
+  {
+    category: "Basis Data & Infrastruktur",
+    items: ["PostgreSQL", "MySQL", "Prisma", "Vercel", "GitHub Actions", "REST API"],
+  },
+  {
+    category: "Arsitektur & Perkakas",
+    items: ["Git & GitHub", "Figma", "Clean Code", "SEO Teknis", "Linux CLI"],
+  },
+];
+
+export const organizationArchives: OrganizationArchive[] = [
+  {
+    name: "Himpunan Mahasiswa Informatika / RPL",
+    subtitle: "Organisasi Kemahasiswaan & Pengembangan Sumber Daya",
+    roles: [
+      {
+        level: "KETUA DIVISI",
+        title: "Divisi Riset & Pengembangan Teknologi",
+        period: "Jan 2025 — Des 2025",
+        bullets: [
+          "Menginisiasi kelas belajar rutin web development (React, Next.js, dan Git) untuk lebih dari 60 anggota.",
+          "Memimpin tim teknis dalam pengembangan portal informasi acara tahunan himpunan.",
+        ],
+      },
+      {
+        level: "STAF",
+        title: "Staf Divisi Pengembangan Teknologi",
+        period: "Feb 2024 — Des 2024",
+        bullets: [
+          "Berkontribusi dalam pemeliharaan website organisasi dan dokumentasi teknis kegiatan.",
+          "Membantu penyelenggaraan seminar teknologi dan workshop UI/UX kampus.",
+        ],
+      },
+    ],
+  },
+  {
+    name: "Komunitas Developer Kampus",
+    subtitle: "Kolaborasi Proyek Open-Source & Hackathon",
+    roles: [
+      {
+        level: "KONTRIBUTOR",
+        title: "Core Team — Web Engineering Track",
+        period: "2025 — Sekarang",
+        bullets: [
+          "Menjadi mentor dasar pemrograman web dan review kode untuk proyek tim pemula.",
+          "Berpartisipasi aktif dalam kompetisi pengembangan aplikasi tingkat nasional.",
+        ],
+      },
+    ],
+  },
+];
