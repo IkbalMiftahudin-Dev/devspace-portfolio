@@ -14,15 +14,9 @@ export const primaryExperience: ExperienceItem[] = [
     period: "Magang Industri",
     location: "Bandung, ID",
     summary:
-      "Mengembangkan aplikasi-aplikasi instansi pemerintahan berskala nasional di PT Dwi Purwa Teknologi menggunakan Laravel, PHP, Vue.js, PostgreSQL, GeoMap, dan FileZilla — termasuk portal resmi DKPP RI (Dewan Kehormatan Penyelenggara Pemilu) serta sistem presensi & kepegawaian SIKADIR (hadirKLH) untuk Kementerian Lingkungan Hidup / Badan Pengendalian Lingkungan Hidup.",
+      "Mengembangkan aplikasi-aplikasi instansi pemerintahan berskala nasional di PT Dwi Purwa Teknologi menggunakan Laravel, PHP, Vue.js, PostgreSQL, GeoMap, dan FileZilla — termasuk portal resmi DKPP RI (Dewan Kehormatan Penyelenggara Pemilu Republik Indonesia).",
     techStack: ["Laravel", "PHP", "Vue.js", "GeoMap", "PostgreSQL", "FileZilla"],
-    links: [
-      { label: "Portal DKPP RI", href: "https://dkpp.go.id/" },
-      {
-        label: "SIKADIR (hadirKLH) — Play Store",
-        href: "https://play.google.com/store/apps/details?id=com.sikadir_mobile&hl=id",
-      },
-    ],
+    links: [{ label: "Portal DKPP RI", href: "https://dkpp.go.id/" }],
     details: [
       {
         topic: "Portal Resmi DKPP RI — Dewan Kehormatan Penyelenggara Pemilu",
@@ -32,17 +26,17 @@ export const primaryExperience: ExperienceItem[] = [
         ],
       },
       {
-        topic: "SIKADIR (hadirKLH) — Kementerian Lingkungan Hidup / BPLH",
+        topic: "Pengembangan Sistem Web & Fitur Pemetaan (GeoMap)",
         bullets: [
-          "Berkontribusi dalam pengembangan SIKADIR (Sistem Rekam Kehadiran / hadirKLH), aplikasi presensi dan kepegawaian untuk ASN/pegawai di lingkungan Kementerian Lingkungan Hidup / Badan Pengendalian Lingkungan Hidup (tersedia di Google Play Store).",
-          "Mengimplementasikan fitur pemetaan dan validasi lokasi kehadiran berbasis GeoMap serta integrasi backend Laravel, PHP, Vue.js, dan PostgreSQL untuk pengelolaan data presensi dan kepegawaian.",
+          "Mengimplementasikan fitur pemetaan interaktif berbasis GeoMap dan antarmuka responsif menggunakan Vue.js yang terintegrasi dengan backend Laravel dan PostgreSQL.",
+          "Mengelola skema basis data relasional, optimasi query, serta validasi data sisi server sesuai standar proyek instansi pemerintahan.",
         ],
       },
       {
         topic: "Stack Industri & Deployment Proyek Pemerintahan",
         bullets: [
-          "Membangun arsitektur backend Laravel & PHP dengan basis data PostgreSQL serta antarmuka interaktif menggunakan Vue.js.",
-          "Mengelola unggah aset, konfigurasi server, dan pemeliharaan rilis produksi melalui FileZilla bersama tim engineering.",
+          "Membangun arsitektur backend Laravel & PHP dengan basis data PostgreSQL serta kolaborasi pengujian bersama tim engineering.",
+          "Mengelola unggah aset, konfigurasi server, dan pemeliharaan rilis produksi melalui FileZilla.",
         ],
       },
     ],
