@@ -14,27 +14,27 @@ export const primaryExperience: ExperienceItem[] = [
     period: "Magang Industri",
     location: "Bandung, ID",
     summary:
-      "Terlibat dalam pengembangan aplikasi web full-stack, integrasi antarmuka dan API, serta pengelolaan basis data untuk solusi teknologi dan instansi di PT Dwi Purwa Teknologi.",
+      "Mengembangkan aplikasi-aplikasi instansi pemerintahan berskala nasional di PT Dwi Purwa Teknologi menggunakan Laravel, PHP, Vue.js, PostgreSQL, GeoMap, dan FileZilla — termasuk portal resmi DKPP RI (Dewan Kehormatan Penyelenggara Pemilu) serta sistem presensi & kepegawaian SIKADIR (hadirKLH) untuk Kementerian Lingkungan Hidup / Badan Pengendalian Lingkungan Hidup.",
     details: [
       {
-        topic: "Pengembangan Frontend & Design System (Next.js & TypeScript)",
+        topic: "Portal Resmi DKPP RI — Dewan Kehormatan Penyelenggara Pemilu",
         bullets: [
-          "Membangun antarmuka berbasis komponen modular menggunakan Next.js App Router, Tailwind CSS, dan Motion.",
-          "Meningkatkan skor Core Web Vitals (LCP & CLS) melalui optimasi gambar, font preload, dan code-splitting.",
+          "Mengembangkan dan memelihara portal layanan informasi publik resmi DKPP RI (dkpp.go.id) berbasis Laravel, PHP, Vue.js, dan PostgreSQL untuk layanan Pengaduan, Jadwal Sidang, Risalah Pemeriksaan, Putusan, JDIH, dan PPID.",
+          "Menjaga kestabilan fitur portal, struktur data relasional, serta proses sinkronisasi aset dan deployment server menggunakan FileZilla.",
         ],
       },
       {
-        topic: "Perancangan Backend & Basis Data (Laravel / Node.js & SQL)",
+        topic: "SIKADIR (hadirKLH) — Kementerian Lingkungan Hidup / BPLH",
         bullets: [
-          "Merancang skema relasional ternormalisasi beserta REST API tervalidasi untuk kebutuhan operasional bisnis.",
-          "Menerapkan autentikasi berbasis sesi/token serta dokumentasi endpoint yang rapi untuk kolaborasi tim.",
+          "Berkontribusi dalam pengembangan SIKADIR (Sistem Rekam Kehadiran / hadirKLH), aplikasi presensi dan kepegawaian untuk ASN/pegawai di lingkungan Kementerian Lingkungan Hidup / Badan Pengendalian Lingkungan Hidup (tersedia di Google Play Store).",
+          "Mengimplementasikan fitur pemetaan dan validasi lokasi kehadiran berbasis GeoMap serta integrasi backend Laravel, PHP, Vue.js, dan PostgreSQL untuk pengelolaan data presensi dan kepegawaian.",
         ],
       },
       {
-        topic: "Deployment & Pemeliharaan Produksi",
+        topic: "Stack Industri & Deployment Proyek Pemerintahan",
         bullets: [
-          "Mengelola pipeline CI/CD otomatis menggunakan GitHub dan Vercel dengan preview deployment per pull request.",
-          "Melakukan audit SEO teknis (metadata dinamis, sitemap, OpenGraph) dan pemantauan error pasca-rilis.",
+          "Membangun arsitektur backend Laravel & PHP dengan basis data PostgreSQL serta antarmuka interaktif menggunakan Vue.js.",
+          "Mengelola unggah aset, konfigurasi server, dan pemeliharaan rilis produksi melalui FileZilla bersama tim engineering.",
         ],
       },
     ],
@@ -61,19 +61,19 @@ export const educationList: EducationItem[] = [
 export const techStackGroups: TechStackGroup[] = [
   {
     category: "Bahasa Pemrograman",
-    items: ["TypeScript", "JavaScript", "PHP", "Python", "SQL", "HTML5", "CSS3"],
+    items: ["TypeScript", "JavaScript", "PHP", "Java", "Python", "SQL", "HTML5", "CSS3"],
   },
   {
     category: "Web & Framework",
-    items: ["Next.js", "React", "Laravel", "Tailwind CSS", "Motion", "Node.js"],
+    items: ["Next.js", "React", "Vue.js", "Laravel", "Tailwind CSS", "Motion", "GeoMap"],
   },
   {
     category: "Basis Data & Infrastruktur",
-    items: ["PostgreSQL", "MySQL", "Prisma", "Vercel", "GitHub Actions", "REST API"],
+    items: ["PostgreSQL", "MySQL", "Prisma", "Vercel", "FileZilla", "REST API"],
   },
   {
     category: "Arsitektur & Perkakas",
-    items: ["Git & GitHub", "Figma", "Clean Code", "SEO Teknis", "Linux CLI"],
+    items: ["Git & GitHub", "Postman", "Figma", "Clean Code", "SEO Teknis", "Linux CLI"],
   },
 ];
 
