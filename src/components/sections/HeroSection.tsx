@@ -107,7 +107,7 @@ export function HeroSection() {
                   fill
                   priority
                   sizes="(max-width: 640px) 240px, (max-width: 768px) 320px, 380px"
-                  className="object-contain object-bottom drop-shadow-[0_24px_38px_rgba(0,0,0,0.34)]"
+                  className="object-contain object-bottom"
                 />
               </motion.div>
             )}
