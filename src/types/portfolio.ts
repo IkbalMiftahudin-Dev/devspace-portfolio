@@ -92,11 +92,13 @@ export interface OrganizationRole {
   title: string;
   period: string;
   bullets: string[];
+  images?: { src: string; caption: string }[];
 }
 
 export interface OrganizationArchive {
   name: string;
   subtitle: string;
+  logo?: string;
   roles: OrganizationRole[];
 }
 

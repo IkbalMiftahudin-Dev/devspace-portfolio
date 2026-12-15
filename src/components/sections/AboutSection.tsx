@@ -199,18 +199,19 @@ export function AboutSection() {
             <div className="rounded-[var(--r-card)] bg-[var(--canvas-2)] border border-[var(--line)] p-6 flex flex-col justify-between gap-4">
               <div>
                 <p className="font-mono-label text-[11px] uppercase tracking-[0.12em] text-[var(--muted)]">
-                  Arsip Organisasi &amp; Komunitas
+                  Arsip Organisasi &amp; Penghargaan
                 </p>
                 <p className="mt-2 text-sm text-[var(--ink-2)] leading-relaxed">
-                  Selain pengembangan proyek teknis, saya aktif berkontribusi di
-                  organisasi kemahasiswaan dan komunitas developer kampus.
+                  Aktif di HIMARPL UPI (Best Advokasi &amp; Ketua Pelaksana
+                  Arak-Arakan), peraih Best Pemrograman Web UPI, serta Ketua
+                  OSIS &amp; SNBP Terbaik SMK Assalaam Bandung.
                 </p>
               </div>
               <Link
                 href="/experience"
                 className="inline-flex items-center gap-1.5 font-mono-label text-xs uppercase tracking-[0.08em] text-[var(--accent)] font-medium hover:underline"
               >
-                <span>Buka arsip pengalaman lengkap</span>
+                <span>Buka arsip pengalaman &amp; penghargaan</span>
                 <ArrowUpRight className="w-4 h-4" />
               </Link>
             </div>

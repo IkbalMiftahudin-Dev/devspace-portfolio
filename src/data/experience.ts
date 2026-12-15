@@ -79,40 +79,147 @@ export const techStackGroups: TechStackGroup[] = [
 
 export const organizationArchives: OrganizationArchive[] = [
   {
-    name: "Himpunan Mahasiswa Informatika / RPL",
-    subtitle: "Organisasi Kemahasiswaan & Pengembangan Sumber Daya",
+    name: "HIMARPL UPI",
+    subtitle: "Himpunan Mahasiswa Rekayasa Perangkat Lunak — Universitas Pendidikan Indonesia",
+    logo: "/images/logos/upi.svg",
     roles: [
       {
-        level: "KETUA DIVISI",
-        title: "Divisi Riset & Pengembangan Teknologi",
-        period: "Jan 2025 — Des 2025",
+        level: "PENGHARGAAN",
+        title: "Best Advokasi HIMARPL (Staf Departemen Advokasi Terbaik Setengah Periode 2025)",
+        period: "14 Agu 2025 · No. T-044/C1/H.RPL/2025",
         bullets: [
-          "Menginisiasi kelas belajar rutin web development (React, Next.js, dan Git) untuk lebih dari 60 anggota.",
-          "Memimpin tim teknis dalam pengembangan portal informasi acara tahunan himpunan.",
+          "Dinobatkan sebagai Staf Departemen Advokasi Terbaik Setengah Periode HIMARPL 2025 (Kabinet Devoria) atas dedikasi dan kinerja dalam mengawal aspirasi mahasiswa.",
+        ],
+        images: [
+          {
+            src: "/images/experience/best-advokasi-himarpl.jpg",
+            caption: "Sertifikat Staf Departemen Advokasi Terbaik HIMARPL 2025",
+          },
         ],
       },
       {
         level: "STAF",
-        title: "Staf Divisi Pengembangan Teknologi",
-        period: "Feb 2024 — Des 2024",
+        title: "Staff Advokasi HIMARPL",
+        period: "2025",
         bullets: [
-          "Berkontribusi dalam pemeliharaan website organisasi dan dokumentasi teknis kegiatan.",
-          "Membantu penyelenggaraan seminar teknologi dan workshop UI/UX kampus.",
+          "Menjembatani komunikasi dan aspirasi mahasiswa Rekayasa Perangkat Lunak terkait akademik, fasilitas, dan kesejahteraan mahasiswa.",
+          "Mengelola alur pengaduan serta penyampaian informasi resmi dari himpunan dan program studi.",
+        ],
+      },
+      {
+        level: "KETUA PELAKSANA",
+        title: "Ketua Pelaksana Arak-Arakan Gelombang 3",
+        period: "2025",
+        bullets: [
+          "Memimpin perencanaan, koordinasi lintas divisi, dan eksekusi penuh kegiatan Arak-Arakan Wisuda Gelombang 3 HIMARPL UPI.",
+        ],
+      },
+      {
+        level: "PANITIA",
+        title: "Staff Arak-Arakan Gelombang 2",
+        period: "2025",
+        bullets: [
+          "Berperan aktif dalam persiapan teknis dan pelaksanaan lapangan kegiatan Arak-Arakan Wisuda Gelombang 2.",
+        ],
+      },
+      {
+        level: "PANITIA",
+        title: "Staff Humas Makrab (Malam Keakraban)",
+        period: "2025",
+        bullets: [
+          "Mengelola komunikasi eksternal, publikasi informasi peserta, serta koordinasi antar angkatan pada kegiatan Makrab HIMARPL.",
+        ],
+      },
+      {
+        level: "PANITIA",
+        title: "Staff Logistik Dies Natalis",
+        period: "2025",
+        bullets: [
+          "Menangani pengadaan, inventarisasi, dan distribusi perlengkapan operasional untuk kelancaran acara Dies Natalis HIMARPL.",
+        ],
+      },
+      {
+        level: "PANITIA",
+        title: "Staff Pameran Dies Natalis",
+        period: "2025",
+        bullets: [
+          "Mengkoordinasikan teknis pameran karya mahasiswa dan alur kunjungan booth selama rangkaian Dies Natalis.",
+        ],
+      },
+      {
+        level: "PANITIA",
+        title: "Staff Medis Mabim (Masa Bimbingan)",
+        period: "2025",
+        bullets: [
+          "Bertanggung jawab atas kesiapsiagaan pertolongan pertama dan pemantauan kesehatan peserta selama kegiatan Masa Bimbingan mahasiswa baru.",
         ],
       },
     ],
   },
   {
-    name: "Komunitas Developer Kampus",
-    subtitle: "Kolaborasi Proyek Open-Source & Hackathon",
+    name: "Penghargaan Universitas Pendidikan Indonesia",
+    subtitle: "Prestasi Akademik — Program Studi Rekayasa Perangkat Lunak",
+    logo: "/images/logos/upi.svg",
     roles: [
       {
-        level: "KONTRIBUTOR",
-        title: "Core Team — Web Engineering Track",
-        period: "2025 — Sekarang",
+        level: "PRESTASI",
+        title: "Best Pemrograman Web",
+        period: "2025",
         bullets: [
-          "Menjadi mentor dasar pemrograman web dan review kode untuk proyek tim pemula.",
-          "Berpartisipasi aktif dalam kompetisi pengembangan aplikasi tingkat nasional.",
+          "Meraih penghargaan Best Pemrograman Web atas kualitas implementasi aplikasi web, fungsionalitas sistem, serta desain antarmuka pada proyek mata kuliah Pemrograman Web.",
+        ],
+        images: [
+          {
+            src: "/images/experience/best-pemrograman-web-upi.jpg",
+            caption: "Dokumentasi Penghargaan Best Pemrograman Web UPI",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    name: "SMK Assalaam Bandung",
+    subtitle: "Kepemimpinan OSIS, Prestasi SNBP & Kepanitiaan Sekolah",
+    logo: "/images/logos/smk-assalaam.png",
+    roles: [
+      {
+        level: "PENGHARGAAN",
+        title: "Ketua OSIS Terbaik SMK Assalaam Bandung",
+        period: "22 Mei 2024",
+        bullets: [
+          "Menerima Sertifikat Penghargaan sebagai Ketua OSIS Terbaik SMK Assalaam Bandung atas kepemimpinan dan kontribusi organisasi selama masa jabatan.",
+        ],
+        images: [
+          {
+            src: "/images/experience/ketua-osis-terbaik.jpg",
+            caption: "Sertifikat Penghargaan Ketua OSIS Terbaik SMK Assalaam Bandung",
+          },
+        ],
+      },
+      {
+        level: "PRESTASI",
+        title: "SNBP Terbaik SMK Assalaam Bandung",
+        period: "22 Mei 2024 · Angkatan 2024",
+        bullets: [
+          "Dinobatkan sebagai Peraih SNBP Terbaik SMK Assalaam Bandung pada Pelepasan Siswa-Siswi Angkatan 2024 dan lolos masuk Universitas Pendidikan Indonesia melalui jalur prestasi.",
+        ],
+        images: [
+          {
+            src: "/images/experience/snbp-terbaik-sertifikat.jpg",
+            caption: "Sertifikat Penghargaan Peraih SNBP Terbaik SMK Assalaam Bandung",
+          },
+          {
+            src: "/images/experience/snbp-terbaik-dokumentasi.jpg",
+            caption: "Dokumentasi Pelepasan Siswa — SNBP Terbaik SMK Assalaam Bandung",
+          },
+        ],
+      },
+      {
+        level: "PANITIA",
+        title: "Staff PPDB SMK Assalaam Bandung",
+        period: "2023 — 2024",
+        bullets: [
+          "Membantu proses pelayanan informasi, pendampingan calon peserta didik baru, dan administrasi Penerimaan Peserta Didik Baru (PPDB) SMK Assalaam Bandung.",
         ],
       },
     ],
