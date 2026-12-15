@@ -15,6 +15,14 @@ export const primaryExperience: ExperienceItem[] = [
     location: "Bandung, ID",
     summary:
       "Mengembangkan aplikasi-aplikasi instansi pemerintahan berskala nasional di PT Dwi Purwa Teknologi menggunakan Laravel, PHP, Vue.js, PostgreSQL, GeoMap, dan FileZilla — termasuk portal resmi DKPP RI (Dewan Kehormatan Penyelenggara Pemilu) serta sistem presensi & kepegawaian SIKADIR (hadirKLH) untuk Kementerian Lingkungan Hidup / Badan Pengendalian Lingkungan Hidup.",
+    techStack: ["Laravel", "PHP", "Vue.js", "GeoMap", "PostgreSQL", "FileZilla"],
+    links: [
+      { label: "Portal DKPP RI", href: "https://dkpp.go.id/" },
+      {
+        label: "SIKADIR (hadirKLH) — Play Store",
+        href: "https://play.google.com/store/apps/details?id=com.sikadir_mobile&hl=id",
+      },
+    ],
     details: [
       {
         topic: "Portal Resmi DKPP RI — Dewan Kehormatan Penyelenggara Pemilu",

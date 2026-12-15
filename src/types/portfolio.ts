@@ -76,6 +76,8 @@ export interface ExperienceItem {
   period: string;
   location: string;
   summary: string;
+  techStack?: string[];
+  links?: { label: string; href: string }[];
   details: ExperienceDetail[];
 }
 

@@ -1,10 +1,9 @@
 "use client";
 
-import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { AnimatePresence, motion } from "motion/react";
-import { ArrowUpRight, ChevronDown, GraduationCap, Briefcase } from "lucide-react";
+import { motion } from "motion/react";
+import { ArrowUpRight, GraduationCap, Briefcase } from "lucide-react";
 import {
   educationList,
   primaryExperience,
@@ -12,8 +11,6 @@ import {
 } from "@/data/experience";
 
 export function AboutSection() {
-  const [expandedIndex, setExpandedIndex] = useState<number | null>(0);
-
   return (
     <section
       id="about"
@@ -53,100 +50,99 @@ export function AboutSection() {
               <span>Pengalaman Teknis Utama</span>
             </div>
 
-            {primaryExperience.map((exp, idx) => {
-              const isOpen = expandedIndex === idx;
-              return (
-                <div
-                  key={exp.role}
-                  className="rounded-[var(--r-card)] bg-[var(--paper)] border border-[var(--line)] p-6"
-                >
-                  <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-3">
-                    <div className="flex items-start gap-4">
-                      {exp.logo && (
-                        <div className="relative h-12 w-24 flex-shrink-0 rounded-[var(--r-pill)] bg-white border border-[var(--line)] p-2 flex items-center justify-center">
-                          <Image
-                            src={exp.logo}
-                            alt={`Logo ${exp.organization}`}
-                            fill
-                            sizes="96px"
-                            className="object-contain p-1.5"
-                          />
-                        </div>
-                      )}
-                      <div>
-                        <h3 className="font-display text-xl font-bold text-[var(--ink)]">
-                          {exp.role}
-                        </h3>
-                        <p className="text-sm font-medium text-[var(--accent)] mt-0.5">
-                          {exp.organization}
-                        </p>
+            {primaryExperience.map((exp) => (
+              <div
+                key={exp.role}
+                className="rounded-[var(--r-card)] bg-[var(--paper)] border border-[var(--line)] p-6"
+              >
+                <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-3">
+                  <div className="flex items-start gap-4">
+                    {exp.logo && (
+                      <div className="relative h-12 w-24 flex-shrink-0 rounded-[var(--r-pill)] bg-white border border-[var(--line)] p-2 flex items-center justify-center">
+                        <Image
+                          src={exp.logo}
+                          alt={`Logo ${exp.organization}`}
+                          fill
+                          sizes="96px"
+                          className="object-contain p-1.5"
+                        />
                       </div>
-                    </div>
-                    <span className="font-mono-label text-xs text-[var(--muted)] whitespace-nowrap">
-                      {exp.period}
-                    </span>
-                  </div>
-
-                  <p className="mt-3 text-sm text-[var(--ink-2)] leading-relaxed">
-                    {exp.summary}
-                  </p>
-
-                  <button
-                    type="button"
-                    onClick={() => setExpandedIndex(isOpen ? null : idx)}
-                    aria-expanded={isOpen}
-                    className="mt-4 inline-flex items-center gap-1.5 font-mono-label text-xs uppercase tracking-[0.08em] text-[var(--accent)] hover:underline cursor-pointer"
-                  >
-                    <span>
-                      {isOpen ? "Sembunyikan detail" : "Lihat detail tanggung jawab"}
-                    </span>
-                    <ChevronDown
-                      className={`w-4 h-4 transition-transform duration-300 ${
-                        isOpen ? "rotate-180" : ""
-                      }`}
-                    />
-                  </button>
-
-                  <AnimatePresence initial={false}>
-                    {isOpen && (
-                      <motion.div
-                        initial={{ height: 0, opacity: 0 }}
-                        animate={{ height: "auto", opacity: 1 }}
-                        exit={{ height: 0, opacity: 0 }}
-                        transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
-                        className="overflow-hidden"
-                      >
-                        <div className="mt-4 pt-4 border-t border-[var(--line)] space-y-4">
-                          {exp.details.map((detail) => (
-                            <div key={detail.topic}>
-                              <h4 className="font-mono-label text-xs font-semibold text-[var(--ink)] uppercase tracking-[0.06em]">
-                                {detail.topic}
-                              </h4>
-                              <ul className="mt-2 space-y-1.5">
-                                {detail.bullets.map((bullet) => (
-                                  <li
-                                    key={bullet}
-                                    className="flex items-start gap-2 text-sm text-[var(--ink-2)] leading-relaxed"
-                                  >
-                                    <span
-                                      className="text-[var(--accent)] select-none"
-                                      aria-hidden="true"
-                                    >
-                                      —
-                                    </span>
-                                    <span>{bullet}</span>
-                                  </li>
-                                ))}
-                              </ul>
-                            </div>
-                          ))}
-                        </div>
-                      </motion.div>
                     )}
-                  </AnimatePresence>
+                    <div>
+                      <h3 className="font-display text-xl font-bold text-[var(--ink)]">
+                        {exp.role}
+                      </h3>
+                      <p className="text-sm font-medium text-[var(--accent)] mt-0.5">
+                        {exp.organization}
+                      </p>
+                    </div>
+                  </div>
+                  <span className="font-mono-label text-xs text-[var(--muted)] whitespace-nowrap">
+                    {exp.period}
+                  </span>
                 </div>
-              );
-            })}
+
+                <p className="mt-3 text-sm text-[var(--ink-2)] leading-relaxed">
+                  {exp.summary}
+                </p>
+
+                {exp.techStack && exp.techStack.length > 0 && (
+                  <div className="mt-4 flex flex-wrap gap-1.5">
+                    {exp.techStack.map((tech) => (
+                      <span
+                        key={tech}
+                        className="px-2.5 py-1 rounded-[var(--r-pill)] bg-[var(--canvas-2)] font-mono-label text-[11px] text-[var(--ink-2)]"
+                      >
+                        {tech}
+                      </span>
+                    ))}
+                  </div>
+                )}
+
+                {exp.links && exp.links.length > 0 && (
+                  <div className="mt-4 flex flex-wrap items-center gap-3">
+                    {exp.links.map((link) => (
+                      <a
+                        key={link.href}
+                        href={link.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1 font-mono-label text-xs uppercase tracking-[0.06em] text-[var(--accent)] hover:underline"
+                      >
+                        <span>{link.label}</span>
+                        <ArrowUpRight className="w-3.5 h-3.5" />
+                      </a>
+                    ))}
+                  </div>
+                )}
+
+                <div className="mt-5 pt-5 border-t border-[var(--line)] space-y-4">
+                  {exp.details.map((detail) => (
+                    <div key={detail.topic}>
+                      <h4 className="font-mono-label text-xs font-semibold text-[var(--ink)] uppercase tracking-[0.06em]">
+                        {detail.topic}
+                      </h4>
+                      <ul className="mt-2 space-y-1.5">
+                        {detail.bullets.map((bullet) => (
+                          <li
+                            key={bullet}
+                            className="flex items-start gap-2 text-sm text-[var(--ink-2)] leading-relaxed"
+                          >
+                            <span
+                              className="text-[var(--accent)] select-none"
+                              aria-hidden="true"
+                            >
+                              —
+                            </span>
+                            <span>{bullet}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            ))}
           </div>
 
           {/* Education + Archive Teaser */}

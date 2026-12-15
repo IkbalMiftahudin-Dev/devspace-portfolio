@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { AnimatePresence, motion } from "motion/react";
-import { ArrowLeft, Calendar, Eye, MapPin, X } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, Calendar, Eye, MapPin, X } from "lucide-react";
 import { organizationArchives, primaryExperience } from "@/data/experience";
 
 export function ExperienceArchiveClient() {
@@ -107,6 +107,40 @@ export function ExperienceArchiveClient() {
                     </span>
                   </div>
                 </div>
+
+                <p className="mt-5 text-sm text-[var(--ink-2)] leading-relaxed">
+                  {exp.summary}
+                </p>
+
+                {exp.techStack && exp.techStack.length > 0 && (
+                  <div className="mt-4 flex flex-wrap gap-1.5">
+                    {exp.techStack.map((tech) => (
+                      <span
+                        key={tech}
+                        className="px-2.5 py-1 rounded-[var(--r-pill)] bg-[var(--canvas-2)] font-mono-label text-[11px] text-[var(--ink-2)]"
+                      >
+                        {tech}
+                      </span>
+                    ))}
+                  </div>
+                )}
+
+                {exp.links && exp.links.length > 0 && (
+                  <div className="mt-4 flex flex-wrap items-center gap-4">
+                    {exp.links.map((link) => (
+                      <a
+                        key={link.href}
+                        href={link.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1 font-mono-label text-xs uppercase tracking-[0.06em] text-[var(--accent)] hover:underline"
+                      >
+                        <span>{link.label}</span>
+                        <ArrowUpRight className="w-3.5 h-3.5" />
+                      </a>
+                    ))}
+                  </div>
+                )}
 
                 <div className="mt-6 pt-6 border-t border-[var(--line)] space-y-6">
                   {exp.details.map((detail) => (
