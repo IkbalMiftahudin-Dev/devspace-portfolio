@@ -191,8 +191,20 @@ export function ContactSection() {
                 className="inline-flex items-center gap-2 px-5 py-3 rounded-[var(--r-pill)] border border-[var(--island-line)] text-[var(--island-ink)] hover:border-[var(--island-accent)] hover:text-[var(--island-accent)] font-mono-label text-xs uppercase tracking-[0.08em] transition-colors"
               >
                 <Download className="w-4 h-4" />
-                <span>Unduh CV</span>
+                <span>Unduh CV (ID)</span>
               </a>
+
+              {profileData.cvUrlEn && (
+                <a
+                  href={profileData.cvUrlEn}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-5 py-3 rounded-[var(--r-pill)] border border-[var(--island-line)] text-[var(--island-ink)] hover:border-[var(--island-accent)] hover:text-[var(--island-accent)] font-mono-label text-xs uppercase tracking-[0.08em] transition-colors"
+                >
+                  <Download className="w-4 h-4" />
+                  <span>Download CV (EN)</span>
+                </a>
+              )}
             </div>
           </motion.div>
 

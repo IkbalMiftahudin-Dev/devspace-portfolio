@@ -26,6 +26,7 @@ export interface ProfileData {
   linkedinUrl: string;
   linkedinDisplay: string;
   cvUrl: string;
+  cvUrlEn?: string;
   profileImage?: string;
   siteUrl: string;
 }

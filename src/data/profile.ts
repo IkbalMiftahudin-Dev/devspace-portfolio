@@ -25,7 +25,8 @@ export const profileData: ProfileData = {
   githubDisplay: "github.com/IkbalMiftahudin-Dev",
   linkedinUrl: "https://www.linkedin.com/in/ikbal-miftahudin", // TODO: Ganti URL LinkedIn asli
   linkedinDisplay: "linkedin.com/in/ikbal-miftahudin",
-  cvUrl: "/documents/CV_Ikbal_Miftahudin.pdf", // TODO: Simpan file PDF CV di public/documents/
+  cvUrl: "/documents/CV_Ikbal_Miftahudin.pdf",
+  cvUrlEn: "/documents/CV_Ikbal_Miftahudin_EN.pdf",
   profileImage: "/images/profile-cutout.png",
   siteUrl: "https://ikbalmiftahudin-dev.vercel.app",
 };
