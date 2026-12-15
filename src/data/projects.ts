@@ -76,4 +76,61 @@ export const projectsData: ProjectItem[] = [
     image: "/images/projects/laperpoll.jpg",
     repoUrl: "https://github.com/IkbalMiftahudin-Dev/LaperPoll---Pemweb-IMK",
   },
+  {
+    index: "06",
+    title: "BALAI Hologram AI — Chrome Extension",
+    repoPath: "IkbalMiftahudin-Dev/EXTENTION-CHROME-BALAI-HOLOGRAM-AI",
+    language: "TypeScript / AI",
+    date: "2026",
+    category: "Full-Stack",
+    description:
+      "Asisten AI holografik 3D (.VRM & mode Piramida) berbasis web dan Ekstensi Chrome dengan perintah suara/teks, manajemen jadwal & tugas harian, log percakapan, serta dukungan integrasi Gemini API.",
+    stack: ["Next.js", "3D Hologram", "Chrome Extension", "Gemini AI"],
+    image: "/images/projects/balai-hologram-ai.jpg",
+    repoUrl:
+      "https://github.com/IkbalMiftahudin-Dev/EXTENTION-CHROME-BALAI-HOLOGRAM-AI",
+    demoUrl: "https://extention-chrome-balai.vercel.app/",
+  },
+  {
+    index: "07",
+    title: "KaryawanAI — Personal Smart Assistant",
+    repoPath: "IkbalMiftahudin-Dev/Karyawan-Assistent-Intelegent",
+    language: "TypeScript / AI",
+    date: "2026",
+    category: "Full-Stack",
+    description:
+      "Dashboard produktivitas dan penjadwalan cerdas berbasis AI dengan fitur AI Daily Briefing, AI Assistant Chat, Knowledge Base SOP & catatan, pelacakan prioritas, serta analisis jam kosong kerja.",
+    stack: ["Next.js", "TypeScript", "AI Assistant", "Vercel"],
+    image: "/images/projects/karyawan-ai.jpg",
+    repoUrl:
+      "https://github.com/IkbalMiftahudin-Dev/Karyawan-Assistent-Intelegent",
+    demoUrl: "https://karyawan-assistent-intelegent-lake.vercel.app/",
+  },
+  {
+    index: "08",
+    title: "DisputeShield — SinerGo Champs",
+    repoPath: "IkbalMiftahudin-Dev/DisputeShield-SinerGo-Champs",
+    language: "TypeScript / Agentic AI",
+    date: "2026",
+    category: "Full-Stack",
+    description:
+      "Platform Agentic AI perlindungan return fraud untuk merchant e-commerce dengan Arbiter Console, verifikasi bukti visual AI Vision (Beyond Text), 5 Tool Calling, Live Trace, dan Human-in-the-Loop (HITL) Gate.",
+    stack: ["Next.js", "Agentic AI", "HITL Gate", "Fraud Scoring"],
+    image: "/images/projects/disputeshield.jpg",
+    repoUrl:
+      "https://github.com/IkbalMiftahudin-Dev/DisputeShield-SinerGo-Champs",
+  },
+  {
+    index: "09",
+    title: "Bee Bold Soccer School Bandung",
+    repoPath: "IkbalMiftahudin-Dev/BEE-BOLD-SS-BANDUNG",
+    language: "Laravel / PHP",
+    date: "2026",
+    category: "Backend & Sistem",
+    description:
+      "Platform web resmi sekolah sepak bola Bee Bold Soccer School Bandung untuk profil akademi, informasi program pembinaan usia muda, berita, jadwal latihan, galeri, serta pendaftaran siswa baru.",
+    stack: ["Laravel", "Blade", "PHP", "MySQL"],
+    image: "/images/projects/bee-bold-ss.jpg",
+    repoUrl: "https://github.com/IkbalMiftahudin-Dev/BEE-BOLD-SS-BANDUNG",
+  },
 ];
