@@ -18,7 +18,7 @@ export const profileData: ProfileData = {
   contactHeadline: "Punya sistem atau produk web yang ingin dibangun?",
   contactSubheadline:
     "Mari diskusikan kebutuhan proyek, peluang karier, atau kolaborasi teknis — respon cepat pada jam kerja.",
-  email: "ikbalmiftahudin15@upi.edu",
+  email: "ikbalmiftahudin1@gmail.com",
   whatsappNumber: "6283844619720",
   whatsappDisplay: "+62 838-4461-9720",
   githubUrl: "https://github.com/IkbalMiftahudin-Dev",
