@@ -33,6 +33,16 @@ export const credentialsData: CredentialItem[] = [
     pdfUrl: "/documents/certificates/myskill-figma.pdf",
   },
   {
+    id: "myskill-uiux-intro",
+    title: "UI/UX Design Introduction (MySkill Short Class)",
+    issuer: "MySkill — UI/UX Research and Design",
+    date: "10 Des 2026",
+    category: "UI/UX",
+    credentialId: "356966/UIX/LM/12/2026",
+    image: "/images/certificates/myskill-uiux-intro.png",
+    pdfUrl: "/documents/certificates/myskill-uiux-intro.pdf",
+  },
+  {
     id: "myskill-chatgpt",
     title: "Maximizing the Use of ChatGPT",
     issuer: "MySkill — Artificial Intelligence",
